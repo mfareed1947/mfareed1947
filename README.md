@@ -128,7 +128,7 @@
 ---
 
 ### Education
-- **B.S. in Computer Science** — Hamdard University, Karachi *(Nov 2021 – Present)*
+- **B.S. in Computer Science** — Hamdard University, Karachi *(Nov 2022 – 2026)*
 - **Web & Application Development** — Saylani Mass IT Training Program (SMIT) *(2021 – 2022)*
 
 ---
@@ -142,15 +142,5 @@
   <a href="https://www.facebook.com/profile.php?id=100082101669402"><img src="https://img.shields.io/badge/Facebook-1877f2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
   <a href="https://www.instagram.com/mfareed1504/"><img src="https://img.shields.io/badge/Instagram-e4405f?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
-```[cite: 2, 3]
-
----
-
-### How to Apply It
-1. Go to `[https://github.com/mfareed1947/mfareed1947](https://github.com/mfareed1947/mfareed1947)`.
-2. Click **Add file → Create new file**, name it `assets/banner.svg`, paste the SVG code, and commit.
-3. Open `README.md`, click the edit pencil, replace everything with the Markdown above, and commit.
-4. Update your GitHub **Bio** on the left sidebar to:  
-   `MERN Stack + AI Engineer | RAG | LLM Integrations | FastAPI | AWS`[cite: 2]
 
 
