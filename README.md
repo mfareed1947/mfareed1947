@@ -54,7 +54,7 @@
 ---
 
 ### About Me
-**MERN Stack + AI Engineer** with 3+ years of commercial experience building and shipping full-stack web applications and production-grade AI products across healthcare, customer support, lead generation, hospitality, fintech, and enterprise automation.
+**MERN Stack + AI Engineer** with 4+ years of commercial experience building and shipping full-stack web applications and production-grade AI products across healthcare, customer support, lead generation, hospitality, fintech, and enterprise automation.
 
 - **AI & Agents:** OpenAI & Claude APIs, LangChain multi-agent workflows, tool use, and voice AI stacks (VAPI, ElevenLabs, Whisper)
 - **RAG & Vector DBs:** Document ingestion, chunking, embeddings, and semantic search with Pinecone, Weaviate, and MongoDB Atlas Vector Search
