@@ -40,7 +40,7 @@
 
 <p align="center">
   <a href="https://fareedportfolioweb.netlify.app/">
-    <img src="./assets/banner.svg" width="100%" alt="Muhammad Fareed — MERN Stack + AI Engineer" />
+    <img src="./Gemini_Generated_Image_c886cbdde8839527.jpeg" width="100%" alt="Muhammad Fareed — MERN Stack + AI Engineer" />
   </a>
 </p>
 
