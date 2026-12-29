@@ -59,14 +59,14 @@
 - **AI & Agents:** OpenAI & Claude APIs, LangChain multi-agent workflows, tool use, and voice AI stacks (VAPI, ElevenLabs, Whisper)
 - **RAG & Vector DBs:** Document ingestion, chunking, embeddings, and semantic search with Pinecone, Weaviate, and MongoDB Atlas Vector Search
 - **Backend & Security:** Node.js, NestJS, Express.js, Python/FastAPI, REST APIs, WebSockets, JWT, OAuth, RBAC, and HIPAA-compliant systems
-- **Cloud & DevOps:** AWS (EC2, ECS, S3, Lambda), Docker, Terraform, Redis caching, and GitHub Actions CI/CD
+- **Cloud & DevOps:** AWS (EC2, ECS, S3, Lambda), Docker, Redis caching, and GitHub Actions CI/CD
 
 ---
 
 ### Core Stack
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,nestjs,python,fastapi,mongodb,postgres,mysql,redis,supabase,firebase,docker,aws,terraform,githubactions,git&perline=10" alt="Core Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,nestjs,python,fastapi,mongodb,postgres,mysql,redis,supabase,firebase,docker,aws,linux,solidity,githubactions,git&perline=10" alt="Core Tech Stack" />
   </a>
 </p>
 
