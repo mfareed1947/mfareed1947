@@ -38,46 +38,119 @@
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mfareed1947&" alt="mfareed1947" /></p> -->
 
-<div align="center">
+<p align="center">
+  <a href="https://fareedportfolioweb.netlify.app/">
+    <img src="./assets/banner.svg" width="100%" alt="Muhammad Fareed — MERN Stack + AI Engineer" />
+  </a>
+</p>
 
-# Hi 👋, I'm Muhammad Fareed
+<p align="center">
+  <a href="https://fareedportfolioweb.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Live-2563eb?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-fareed-soyal"><img src="https://img.shields.io/badge/LinkedIn-Soyal-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mfareed1504@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0f172a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mfareed1947&label=Views&color=1d4ed8&style=for-the-badge" alt="Profile Views" />
+</p>
 
-**MERN Stack + AI Engineer** · RAG Pipelines · Multi-Agent LLMs · FastAPI & Node · AWS
+---
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-0f172a?style=flat-square)](https://fareedportfolioweb.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-muhammad--fareed--soyal-0a66c2?style=flat-square)](https://www.linkedin.com/in/muhammad-fareed-soyal)
-[![Email](https://img.shields.io/badge/Email-mfareed1504%40gmail.com-1f2937?style=flat-square)](mailto:mfareed1504@gmail.com)
-[![Views](https://komarev.com/ghpvc/?username=mfareed1947&label=Profile%20views&color=0e75b6&style=flat-square)](https://github.com/mfareed1947)
+### About Me
+**MERN Stack + AI Engineer** with 3+ years of commercial experience building and shipping full-stack web applications and production-grade AI products across healthcare, customer support, lead generation, hospitality, fintech, and enterprise automation.
 
-</div>
+- **AI & Agents:** OpenAI & Claude APIs, LangChain multi-agent workflows, tool use, and voice AI stacks (VAPI, ElevenLabs, Whisper)
+- **RAG & Vector DBs:** Document ingestion, chunking, embeddings, and semantic search with Pinecone, Weaviate, and MongoDB Atlas Vector Search
+- **Backend & Security:** Node.js, NestJS, Express.js, Python/FastAPI, REST APIs, WebSockets, JWT, OAuth, RBAC, and HIPAA-compliant systems
+- **Cloud & DevOps:** AWS (EC2, ECS, S3, Lambda), Docker, Terraform, Redis caching, and GitHub Actions CI/CD
 
-- 🔭 Shipped & contributed to AI/full-stack products across healthcare, SaaS, and automation (including **Specter AI**, **PracticeFlow**, **OrthoVitality**, **JK-SaaS**, and **CoinHunt**)
-- 🧠 Core focus: **RAG pipelines** (Pinecone, Weaviate, MongoDB Atlas), **LangChain multi-agent workflows**, and **voice AI** (VAPI, ElevenLabs, Whisper)
-- 🛠️ Backend & APIs: **Node.js, NestJS, Express.js, Python/FastAPI**, RBAC/JWT auth, WebSockets, Stripe & Twilio
-- ☁️ Cloud & Delivery: **AWS (EC2, ECS, S3, Lambda)**, Docker, Terraform, Redis, GitHub Actions CI/CD
-- 🎓 Teaching: **MERN Stack Instructor & Trainer** @ Saylani Mass IT
-- 🌐 Portfolio: [fareedportfolioweb.netlify.app](https://fareedportfolioweb.netlify.app/)
+---
 
-### Connect
-[![Dev.to](https://img.shields.io/badge/Dev.to-mfareed1947-0a0a0a?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/mfareed1947)
-[![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-18764363-f58025?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/18764363)
-[![Medium](https://img.shields.io/badge/Medium-%40mfareed1504-12100e?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@mfareed1504)
-[![Facebook](https://img.shields.io/badge/Facebook-Profile-1877f2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100082101669402)
-[![Instagram](https://img.shields.io/badge/Instagram-mfareed1504-e4405f?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/mfareed1504/)
+### Core Stack
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,nestjs,python,fastapi,mongodb,postgres,mysql,redis,supabase,firebase,docker,aws,terraform,githubactions,git&perline=10" alt="Core Tech Stack" />
+  </a>
+</p>
 
-### Tech Stack
-| Area | Tools |
+| Layer | Technologies |
 | :--- | :--- |
-| **AI & Agents** | OpenAI API, Claude API, LangChain, RAG, Pinecone, Weaviate, VAPI, ElevenLabs, Whisper |
-| **Frontend** | React.js, Next.js, TypeScript, React Native, Tailwind CSS, Redux, Socket.IO |
-| **Backend & DB** | Node.js, NestJS, Express.js, FastAPI, MongoDB, PostgreSQL, MySQL, Redis, Supabase, Firebase |
-| **Cloud & DevOps** | AWS (EC2, ECS, S3, Lambda), Docker, Terraform, GitHub Actions, Linux, Git |
+| **AI & LLM** | OpenAI API, Claude API, LangChain, VAPI, ElevenLabs, Whisper, Prompt Engineering |
+| **RAG & Vector Stores** | Pinecone, Weaviate, MongoDB Atlas Vector Search, Document Ingestion Pipelines |
+| **Frontend & Real-Time** | React.js, Next.js, TypeScript, Tailwind CSS, Redux, Socket.IO |
+| **Backend & Data** | Node.js, NestJS, Express.js, FastAPI, MongoDB, PostgreSQL, MySQL, Redis, Supabase, Drizzle ORM |
+| **Cloud, Auth & APIs** | AWS (EC2, ECS, S3, Lambda), Docker, Terraform, GitHub Actions, JWT, RBAC, Clerk, Stripe, Twilio |
 
-### Selected Systems
-- **Specter AI** — Multi-tenant RAG chatbot SaaS with isolated Pinecone knowledge bases, embeddable widget, and AWS EC2 CI/CD.
-- **PracticeFlow** — HIPAA-compliant healthcare SaaS with RBAC, Socket.IO, Redis caching, Docker/Terraform, and AWS ECS.
-- **OrthoVitality** — Medical e-commerce RAG chatbot querying large PDF sets via Pinecone, LangChain, and MongoDB.
-- **JK-SaaS** — Multi-tenant RAG backend built with Python/FastAPI and Weaviate.
-- **CoinHunt** — Real-time crypto trading bot using WebSockets, Binance API, TA-Lib, and Backtrader.
+---
+
+### Production AI Products Shipped
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Specter AI</strong> — <sub>Multi-Tenant RAG Chatbot SaaS</sub><br/><br/>
+      <sub>Isolated Pinecone knowledge bases per tenant, document ingestion APIs, configurable LLM responses, embeddable chat widget, and AWS EC2 CI/CD.</sub><br/>
+      <sub><code>Node.js</code> <code>React</code> <code>OpenAI</code> <code>Pinecone</code> <code>LangChain</code> <code>AWS EC2</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>PracticeFlow</strong> — <sub>HIPAA-Compliant Healthcare SaaS</sub><br/><br/>
+      <sub>4-role RBAC backend, real-time Socket.IO messaging, OpenAI clinical document classification, Redis caching, Docker/Terraform, and AWS ECS deployment.</sub><br/>
+      <sub><code>Node.js</code> <code>Next.js</code> <code>TypeScript</code> <code>Redis</code> <code>AWS ECS</code> <code>Terraform</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>OrthoVitality</strong> — <sub>Medical E-commerce RAG Chatbot</sub><br/><br/>
+      <sub>Production Node.js backend querying thousands of medical PDFs stored in Pinecone, orchestrated with LangChain and persisted in MongoDB.</sub><br/>
+      <sub><code>Node.js</code> <code>MongoDB</code> <code>OpenAI</code> <code>Pinecone</code> <code>LangChain</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>JK-SaaS</strong> — <sub>Multi-Tenant RAG Backend</sub><br/><br/>
+      <sub>FastAPI REST endpoints powering multi-tenant AI response generation backed by Weaviate for scalable semantic search.</sub><br/>
+      <sub><code>Python</code> <code>FastAPI</code> <code>Weaviate</code> <code>RAG</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <strong>CoinHunt</strong> — <sub>High-Frequency Crypto Trading Bot</sub><br/><br/>
+      <sub>Live WebSocket connections to Binance API for real-time market data, automated trade execution, and backtesting infrastructure.</sub><br/>
+      <sub><code>Python</code> <code>TA-Lib</code> <code>Backtrader</code> <code>WebSockets</code> <code>Binance API</code></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Work Experience
+- **MERN Stack + AI Engineer** · *Impleko AI* `(Aug 2024 – Dec 2025 | Remote)`  
+  Built end-to-end RAG pipelines, LangChain multi-agent workflows, and voice AI agents across 6 shipped production products (`NewMedix`, `OrthoVitality`, `useSpecter`, `CoachesBot`, `Humata AI`, and enterprise automation tools). Deployed containerized Node.js & Python services on AWS with Docker and GitHub Actions.
+- **MERN Stack Developer** · *Esspfa IT Solution* `(Jul 2023 – Aug 2024)`  
+  Built scalable REST APIs and integrated AI/ML services (OpenAI GPT, Google Cloud NLP, Amazon Personalize) across 5+ production apps (`BookingTek`, `GoodGoblin.ai`, `Torquelist`, `SecondaryDAO`, `PracticeFlow`), including Oracle Micros Simphony POS and Opera PMS integrations.
+- **Instructor & Trainer (MERN Stack)** · *Saylani Mass IT* `(Dec 2023 – Present)`  
+  Teaching MongoDB, Express.js, React.js, Node.js, backend API architecture, authentication, and full-stack AI integration patterns.
+
+---
+
+### Education
+- **B.S. in Computer Science** — Hamdard University, Karachi *(Nov 2021 – Present)*
+- **Web & Application Development** — Saylani Mass IT Training Program (SMIT) *(2021 – 2022)*
+
+---
+
+### Connect With Me
+<p align="left">
+  <a href="https://www.linkedin.com/in/muhammad-fareed-soyal"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://dev.to/mfareed1947"><img src="https://img.shields.io/badge/Dev.to-0f172a?style=flat-square&logo=devdotto&logoColor=white" alt="Dev.to" /></a>
+  <a href="https://stackoverflow.com/users/18764363"><img src="https://img.shields.io/badge/Stack%20Overflow-f58025?style=flat-square&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <a href="https://medium.com/@mfareed1504"><img src="https://img.shields.io/badge/Medium-0f172a?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://www.facebook.com/profile.php?id=100082101669402"><img src="https://img.shields.io/badge/Facebook-1877f2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/mfareed1504/"><img src="https://img.shields.io/badge/Instagram-e4405f?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
+```[cite: 2, 3]
+
+---
+
+### How to Apply It
+1. Go to `[https://github.com/mfareed1947/mfareed1947](https://github.com/mfareed1947/mfareed1947)`.
+2. Click **Add file → Create new file**, name it `assets/banner.svg`, paste the SVG code, and commit.
+3. Open `README.md`, click the edit pencil, replace everything with the Markdown above, and commit.
+4. Update your GitHub **Bio** on the left sidebar to:  
+   `MERN Stack + AI Engineer | RAG | LLM Integrations | FastAPI | AWS`[cite: 2]
 
 
